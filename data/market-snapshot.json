@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-02T14:47:11.157Z",
+  "generatedAt": "2026-11-09T15:12:50.951Z",
   "sources": {
     "prices": "Yahoo Finance — cours mensuels ajustés des dividendes (10 ans)",
     "inflation": "Eurostat — IPCH (prc_hicp_minr)",
@@ -10,219 +10,219 @@
     "CW8.PA": {
       "name": "Amundi Index Solutions - Amundi MSCI World Swap UCITS ETF EUR Acc",
       "currency": "EUR",
-      "months": 119,
-      "mu": 0.11994,
-      "sigma": 0.12905,
-      "lastPrice": 703.39001,
+      "months": 120,
+      "mu": 0.11806,
+      "sigma": 0.12875,
+      "lastPrice": 697.03998,
       "lastDate": "2026-11",
       "firstDate": "2016-11",
       "maxDrawdown": 0.18615,
       "perf": {
-        "1a": 0.15748,
-        "3a": 0.17554,
-        "5a": 0.10877,
-        "10a": null
+        "1a": 0.14609,
+        "3a": 0.15804,
+        "5a": 0.0989,
+        "10a": 0.11602
       }
     },
     "PSP5.PA": {
       "name": "Amundi PEA S&P 500 UCITS ETF Acc",
       "currency": "EUR",
-      "months": 119,
-      "mu": 0.14074,
-      "sigma": 0.14163,
-      "lastPrice": 59.73,
+      "months": 120,
+      "mu": 0.13828,
+      "sigma": 0.14135,
+      "lastPrice": 58.94,
       "lastDate": "2026-11",
       "firstDate": "2016-11",
       "maxDrawdown": 0.17651,
       "perf": {
-        "1a": 0.15981,
-        "3a": 0.1868,
-        "5a": 0.11955,
-        "10a": null
+        "1a": 0.14985,
+        "3a": 0.16842,
+        "5a": 0.10817,
+        "10a": 0.13688
       }
     },
     "PUST.PA": {
       "name": "Amundi PEA Nasdaq-100 UCITS ETF Acc",
       "currency": "EUR",
-      "months": 119,
-      "mu": 0.19224,
-      "sigma": 0.18158,
-      "lastPrice": 102.16,
+      "months": 120,
+      "mu": 0.18789,
+      "sigma": 0.18169,
+      "lastPrice": 99.24,
       "lastDate": "2026-11",
       "firstDate": "2016-11",
       "maxDrawdown": 0.29757,
       "perf": {
-        "1a": 0.16501,
-        "3a": 0.20657,
-        "5a": 0.12469,
-        "10a": null
+        "1a": 0.14358,
+        "3a": 0.17832,
+        "5a": 0.11514,
+        "10a": 0.18695
       }
     },
     "EXSA.DE": {
       "name": "iShares STOXX Europe 600 UCITS ETF (DE) EUR (Dist)",
       "currency": "EUR",
-      "months": 119,
-      "mu": 0.09502,
-      "sigma": 0.13537,
-      "lastPrice": 64.07,
+      "months": 120,
+      "mu": 0.09563,
+      "sigma": 0.1348,
+      "lastPrice": 64.98,
       "lastDate": "2026-11",
       "firstDate": "2016-11",
       "maxDrawdown": 0.22974,
       "perf": {
-        "1a": 0.14916,
-        "3a": 0.14953,
-        "5a": 0.09905,
-        "10a": null
+        "1a": 0.13458,
+        "3a": 0.14045,
+        "5a": 0.08957,
+        "10a": 0.0904
       }
     },
     "PAEEM.PA": {
       "name": "Amundi PEA Émergent (MSCI Emerging) ESG Transition UCITS ETF Acc",
       "currency": "EUR",
-      "months": 90,
-      "mu": 0.09335,
-      "sigma": 0.15431,
-      "lastPrice": 34.275,
+      "months": 91,
+      "mu": 0.09018,
+      "sigma": 0.15377,
+      "lastPrice": 33.71,
       "lastDate": "2026-11",
       "firstDate": "2019-04",
       "maxDrawdown": 0.22888,
       "perf": {
-        "1a": 0.21075,
-        "3a": 0.19089,
-        "5a": 0.08086,
+        "1a": 0.17579,
+        "3a": 0.17636,
+        "5a": 0.07316,
         "10a": null
       }
     },
     "IWDA.AS": {
       "name": "iShares Core MSCI World UCITS ETF USD (Acc)",
       "currency": "EUR",
-      "months": 119,
-      "mu": 0.12187,
-      "sigma": 0.13047,
-      "lastPrice": 129.35001,
+      "months": 120,
+      "mu": 0.12003,
+      "sigma": 0.13017,
+      "lastPrice": 128.25,
       "lastDate": "2026-11",
       "firstDate": "2016-11",
       "maxDrawdown": 0.1861,
       "perf": {
-        "1a": 0.16113,
-        "3a": 0.17879,
-        "5a": 0.11127,
-        "10a": null
+        "1a": 0.14991,
+        "3a": 0.16139,
+        "5a": 0.10181,
+        "10a": 0.11802
       }
     },
     "IEAC.AS": {
       "name": "iShares Core € Corp Bond UCITS ETF EUR (Dist)",
       "currency": "EUR",
-      "months": 119,
-      "mu": 0.00917,
-      "sigma": 0.04842,
-      "lastPrice": 116.71,
+      "months": 120,
+      "mu": 0.00962,
+      "sigma": 0.04823,
+      "lastPrice": 117.33,
       "lastDate": "2026-11",
       "firstDate": "2016-11",
       "maxDrawdown": 0.16103,
       "perf": {
-        "1a": -0.00603,
-        "3a": 0.03248,
-        "5a": -0.00042,
-        "10a": null
+        "1a": 0.00123,
+        "3a": 0.02509,
+        "5a": 0.00047,
+        "10a": 0.0085
       }
     },
     "VWCE.DE": {
       "name": "Vanguard FTSE All-World UCITS ETF USD Accumulation",
       "currency": "EUR",
-      "months": 87,
-      "mu": 0.12976,
-      "sigma": 0.13298,
-      "lastPrice": 168.78,
+      "months": 88,
+      "mu": 0.127,
+      "sigma": 0.13257,
+      "lastPrice": 167.14,
       "lastDate": "2026-11",
       "firstDate": "2019-07",
       "maxDrawdown": 0.19138,
       "perf": {
-        "1a": 0.16529,
-        "3a": 0.17841,
-        "5a": 0.10829,
+        "1a": 0.14936,
+        "3a": 0.16,
+        "5a": 0.09802,
         "10a": null
       }
     },
     "IS3N.DE": {
       "name": "iShares Core MSCI EM IMI UCITS ETF USD (Acc)",
       "currency": "EUR",
-      "months": 119,
-      "mu": 0.0884,
-      "sigma": 0.14631,
-      "lastPrice": 45.269,
+      "months": 120,
+      "mu": 0.08581,
+      "sigma": 0.14605,
+      "lastPrice": 44.415,
       "lastDate": "2026-11",
       "firstDate": "2016-11",
       "maxDrawdown": 0.23039,
       "perf": {
-        "1a": 0.18913,
-        "3a": 0.17256,
-        "5a": 0.07999,
-        "10a": null
+        "1a": 0.15821,
+        "3a": 0.15603,
+        "5a": 0.0737,
+        "10a": 0.07804
       }
     },
     "SMC.PA": {
       "name": "State Street SPDR MSCI Europe Small Cap UCITS ETF",
       "currency": "EUR",
-      "months": 119,
-      "mu": 0.08663,
-      "sigma": 0.16867,
-      "lastPrice": 397.79999,
+      "months": 120,
+      "mu": 0.08689,
+      "sigma": 0.16796,
+      "lastPrice": 401.75,
       "lastDate": "2026-11",
       "firstDate": "2016-11",
       "maxDrawdown": 0.29631,
       "perf": {
-        "1a": 0.13657,
-        "3a": 0.13803,
-        "5a": 0.04715,
-        "10a": null
+        "1a": 0.11768,
+        "3a": 0.11709,
+        "5a": 0.04045,
+        "10a": 0.0755
       }
     },
     "SPYW.DE": {
       "name": "State Street SPDR S&P Euro Dividend Aristocrats UCITS ETF",
       "currency": "EUR",
-      "months": 119,
-      "mu": 0.08064,
-      "sigma": 0.1432,
-      "lastPrice": 30.815,
+      "months": 120,
+      "mu": 0.08135,
+      "sigma": 0.14258,
+      "lastPrice": 31.245,
       "lastDate": "2026-11",
       "firstDate": "2016-11",
       "maxDrawdown": 0.27659,
       "perf": {
-        "1a": 0.18028,
-        "3a": 0.16077,
-        "5a": 0.10612,
-        "10a": null
+        "1a": 0.18236,
+        "3a": 0.15467,
+        "5a": 0.10016,
+        "10a": 0.07378
       }
     },
     "IEGA.AS": {
       "name": "iShares Core € Govt Bond UCITS ETF EUR (Dist)",
       "currency": "EUR",
-      "months": 119,
-      "mu": -0.0035,
-      "sigma": 0.05446,
-      "lastPrice": 105.57,
+      "months": 120,
+      "mu": -0.00259,
+      "sigma": 0.0543,
+      "lastPrice": 106.5,
       "lastDate": "2026-11",
       "firstDate": "2016-11",
       "maxDrawdown": 0.21611,
       "perf": {
-        "1a": -0.02576,
-        "3a": 0.01305,
-        "5a": -0.02937,
-        "10a": null
+        "1a": -0.01479,
+        "3a": 0.00383,
+        "5a": -0.02553,
+        "10a": -0.00405
       }
     },
     "CSH2.PA": {
       "name": "Multi Units Luxembourg - Amundi Smart Overnight Return UCITS ETF Acc",
       "currency": "EUR",
-      "months": 19,
-      "mu": 0.02295,
-      "sigma": 0.00185,
-      "lastPrice": 110.4,
+      "months": 20,
+      "mu": 0.02224,
+      "sigma": 0.00199,
+      "lastPrice": 110.48,
       "lastDate": "2026-11",
       "firstDate": "2025-03",
       "maxDrawdown": 0,
       "perf": {
-        "1a": 0.02317,
+        "1a": 0.02202,
         "3a": null,
         "5a": null,
         "10a": null
@@ -231,34 +231,34 @@
     "8PSG.DE": {
       "name": "Invesco Physical Gold ETC",
       "currency": "EUR",
-      "months": 119,
-      "mu": 0.12562,
-      "sigma": 0.14134,
-      "lastPrice": 338.48001,
+      "months": 120,
+      "mu": 0.1291,
+      "sigma": 0.14109,
+      "lastPrice": 353.95999,
       "lastDate": "2026-11",
       "firstDate": "2016-11",
       "maxDrawdown": 0.21082,
       "perf": {
-        "1a": -0.03103,
-        "3a": 0.26518,
-        "5a": 0.17345,
-        "10a": null
+        "1a": -0.01803,
+        "3a": 0.28418,
+        "5a": 0.18128,
+        "10a": 0.12653
       }
     },
     "BTC-EUR": {
       "name": "Bitcoin EUR",
       "currency": "EUR",
       "months": 119,
-      "mu": 0.66889,
-      "sigma": 0.68203,
-      "lastPrice": 69386.28125,
+      "mu": 0.66543,
+      "sigma": 0.68231,
+      "lastPrice": 66923.97656,
       "lastDate": "2026-11",
       "firstDate": "2016-12",
       "maxDrawdown": 0.74393,
       "perf": {
-        "1a": -0.10951,
-        "3a": 0.26075,
-        "5a": 0.06639,
+        "1a": -0.14111,
+        "3a": 0.24565,
+        "5a": 0.05872,
         "10a": null
       }
     },
@@ -266,170 +266,165 @@
       "name": "Ethereum EUR",
       "currency": "EUR",
       "months": 107,
-      "mu": 0.51349,
-      "sigma": 0.87377,
-      "lastPrice": 2041.16003,
+      "mu": 0.50575,
+      "sigma": 0.87407,
+      "lastPrice": 1900.76001,
       "lastDate": "2026-11",
       "firstDate": "2017-12",
       "maxDrawdown": 0.89617,
       "perf": {
-        "1a": -0.2086,
-        "3a": 0.02698,
-        "5a": -0.12968,
+        "1a": -0.26303,
+        "3a": 0.00287,
+        "5a": -0.142,
         "10a": null
       }
     }
   },
   "correlations": {
     "8PSG.DE": {
-      "BTC-EUR": -0.077,
-      "CW8.PA": -0.007,
-      "ETH-EUR": -0.047,
-      "EXSA.DE": 0.009,
-      "IEAC.AS": 0.097,
-      "IEGA.AS": 0.124,
-      "IS3N.DE": 0.117,
-      "IWDA.AS": -0.003,
-      "PAEEM.PA": 0.143,
-      "PSP5.PA": -0.006,
-      "PUST.PA": -0.004,
+      "BTC-EUR": -0.08,
+      "CW8.PA": -0.012,
+      "ETH-EUR": -0.052,
+      "EXSA.DE": 0.008,
+      "IEAC.AS": 0.098,
+      "IEGA.AS": 0.127,
+      "IS3N.DE": 0.111,
+      "IWDA.AS": -0.008,
+      "PAEEM.PA": 0.138,
+      "PSP5.PA": -0.012,
+      "PUST.PA": -0.011,
       "SMC.PA": 0.02,
       "SPYW.DE": 0.007,
-      "VWCE.DE": 0.016
+      "VWCE.DE": 0.009
     },
     "BTC-EUR": {
-      "CW8.PA": 0.144,
+      "CW8.PA": 0.146,
       "ETH-EUR": 0.748,
-      "EXSA.DE": 0.099,
-      "IEAC.AS": -0.035,
-      "IEGA.AS": -0.008,
-      "IS3N.DE": 0.113,
-      "IWDA.AS": 0.144,
-      "PAEEM.PA": 0.106,
-      "PSP5.PA": 0.154,
-      "PUST.PA": 0.142,
-      "SMC.PA": 0.11,
-      "SPYW.DE": 0.056,
-      "VWCE.DE": 0.139
+      "EXSA.DE": 0.098,
+      "IEAC.AS": -0.036,
+      "IEGA.AS": -0.011,
+      "IS3N.DE": 0.115,
+      "IWDA.AS": 0.146,
+      "PAEEM.PA": 0.108,
+      "PSP5.PA": 0.157,
+      "PUST.PA": 0.146,
+      "SMC.PA": 0.109,
+      "SPYW.DE": 0.055,
+      "VWCE.DE": 0.142
     },
     "CW8.PA": {
-      "ETH-EUR": 0.089,
-      "EXSA.DE": 0.813,
-      "IEAC.AS": 0.599,
-      "IEGA.AS": 0.349,
-      "IS3N.DE": 0.666,
+      "ETH-EUR": 0.093,
+      "EXSA.DE": 0.812,
+      "IEAC.AS": 0.596,
+      "IEGA.AS": 0.345,
+      "IS3N.DE": 0.668,
       "IWDA.AS": 0.999,
-      "PAEEM.PA": 0.608,
+      "PAEEM.PA": 0.61,
       "PSP5.PA": 0.981,
       "PUST.PA": 0.867,
-      "SMC.PA": 0.785,
-      "SPYW.DE": 0.667,
+      "SMC.PA": 0.784,
+      "SPYW.DE": 0.666,
       "VWCE.DE": 0.991
     },
     "ETH-EUR": {
-      "EXSA.DE": 0.003,
-      "IEAC.AS": -0.125,
-      "IEGA.AS": -0.117,
-      "IS3N.DE": 0.115,
-      "IWDA.AS": 0.092,
-      "PAEEM.PA": 0.079,
-      "PSP5.PA": 0.117,
-      "PUST.PA": 0.172,
+      "EXSA.DE": 0.004,
+      "IEAC.AS": -0.126,
+      "IEGA.AS": -0.121,
+      "IS3N.DE": 0.118,
+      "IWDA.AS": 0.097,
+      "PAEEM.PA": 0.084,
+      "PSP5.PA": 0.121,
+      "PUST.PA": 0.178,
       "SMC.PA": 0.015,
       "SPYW.DE": -0.079,
-      "VWCE.DE": 0.023
+      "VWCE.DE": 0.03
     },
     "EXSA.DE": {
       "IEAC.AS": 0.648,
       "IEGA.AS": 0.365,
-      "IS3N.DE": 0.654,
-      "IWDA.AS": 0.816,
+      "IS3N.DE": 0.653,
+      "IWDA.AS": 0.814,
       "PAEEM.PA": 0.614,
-      "PSP5.PA": 0.704,
-      "PUST.PA": 0.538,
+      "PSP5.PA": 0.703,
+      "PUST.PA": 0.536,
       "SMC.PA": 0.938,
       "SPYW.DE": 0.922,
-      "VWCE.DE": 0.825
+      "VWCE.DE": 0.823
     },
     "IEAC.AS": {
-      "IEGA.AS": 0.838,
-      "IS3N.DE": 0.521,
-      "IWDA.AS": 0.6,
-      "PAEEM.PA": 0.531,
-      "PSP5.PA": 0.533,
-      "PUST.PA": 0.494,
+      "IEGA.AS": 0.837,
+      "IS3N.DE": 0.519,
+      "IWDA.AS": 0.598,
+      "PAEEM.PA": 0.528,
+      "PSP5.PA": 0.53,
+      "PUST.PA": 0.489,
       "SMC.PA": 0.682,
       "SPYW.DE": 0.607,
-      "VWCE.DE": 0.651
+      "VWCE.DE": 0.647
     },
     "IEGA.AS": {
-      "IS3N.DE": 0.282,
-      "IWDA.AS": 0.348,
-      "PAEEM.PA": 0.333,
-      "PSP5.PA": 0.304,
-      "PUST.PA": 0.334,
+      "IS3N.DE": 0.278,
+      "IWDA.AS": 0.344,
+      "PAEEM.PA": 0.328,
+      "PSP5.PA": 0.3,
+      "PUST.PA": 0.328,
       "SMC.PA": 0.367,
       "SPYW.DE": 0.337,
-      "VWCE.DE": 0.433
+      "VWCE.DE": 0.427
     },
     "IS3N.DE": {
-      "IWDA.AS": 0.667,
+      "IWDA.AS": 0.669,
       "PAEEM.PA": 0.987,
-      "PSP5.PA": 0.598,
-      "PUST.PA": 0.588,
-      "SMC.PA": 0.648,
-      "SPYW.DE": 0.529,
-      "VWCE.DE": 0.737
+      "PSP5.PA": 0.6,
+      "PUST.PA": 0.591,
+      "SMC.PA": 0.647,
+      "SPYW.DE": 0.528,
+      "VWCE.DE": 0.738
     },
     "IWDA.AS": {
-      "PAEEM.PA": 0.609,
+      "PAEEM.PA": 0.611,
       "PSP5.PA": 0.982,
       "PUST.PA": 0.866,
-      "SMC.PA": 0.787,
-      "SPYW.DE": 0.67,
+      "SMC.PA": 0.785,
+      "SPYW.DE": 0.668,
       "VWCE.DE": 0.992
     },
     "PAEEM.PA": {
-      "PSP5.PA": 0.537,
-      "PUST.PA": 0.538,
-      "SMC.PA": 0.599,
-      "SPYW.DE": 0.489,
-      "VWCE.DE": 0.692
+      "PSP5.PA": 0.54,
+      "PUST.PA": 0.541,
+      "SMC.PA": 0.598,
+      "SPYW.DE": 0.488,
+      "VWCE.DE": 0.694
     },
     "PSP5.PA": {
       "PUST.PA": 0.902,
-      "SMC.PA": 0.685,
-      "SPYW.DE": 0.549,
-      "VWCE.DE": 0.964
+      "SMC.PA": 0.683,
+      "SPYW.DE": 0.547,
+      "VWCE.DE": 0.965
     },
     "PUST.PA": {
-      "SMC.PA": 0.54,
-      "SPYW.DE": 0.353,
-      "VWCE.DE": 0.843
+      "SMC.PA": 0.537,
+      "SPYW.DE": 0.351,
+      "VWCE.DE": 0.844
     },
     "SMC.PA": {
       "SPYW.DE": 0.899,
-      "VWCE.DE": 0.803
+      "VWCE.DE": 0.8
     },
     "SPYW.DE": {
-      "VWCE.DE": 0.686
+      "VWCE.DE": 0.684
     }
   },
   "macro": {
     "inflationFR": {
-      "value": 0.034,
-      "period": "2026-09",
+      "value": 0.038,
+      "period": "2026-10",
       "label": "Inflation IPCH France (glissement annuel)"
     },
     "inflationEA": {
-      "value": 0.038,
-      "period": "2026-09",
+      "value": 0.04,
+      "period": "2026-10",
       "label": "Inflation IPCH zone euro (glissement annuel)"
-    },
-    "estr": {
-      "value": 0.0244,
-      "period": "2026-10-30",
-      "label": "€STR (taux monétaire au jour le jour)"
     },
     "oat10": {
       "value": 0.0444,
@@ -437,5 +432,7 @@
       "label": "Taux de l'État français à 10 ans"
     }
   },
-  "errors": []
+  "errors": [
+    "BCE estr : The operation was aborted due to timeout"
+  ]
 }
